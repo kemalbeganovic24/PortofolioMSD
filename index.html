@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kemal Beganović | Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Kemal Beganović — mobile i software developer iz Viteza. iOS, Android, Flutter, Java i web projekti.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230a66ff'/%3E%3Cstop offset='1' stop-color='%234c3bd6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M12 10l-6 6 6 6M20 10l6 6-6 6M17.5 8l-3 16' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 /* VOICE: miran, precizan, Apple-stil portfolio developera — puno zraka, sitni detalji.
    IDEA: radni sto developera — ekran telefona koji prikazuje projekat koji odabereš.
@@ -37,9 +40,11 @@ h2{font-size:clamp(32px,5vw,50px);font-weight:800}
 <style>
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
-.logo b{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--acc);color:#fff;font-size:17px}
-.logo i{color:var(--acc);font-style:normal}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(140deg,#0a66ff,#4c3bd6);color:#fff;font-size:14px;font-weight:800;letter-spacing:-.02em}
+.logo span{display:flex;flex-direction:column;font-weight:700;font-size:16px;line-height:1.15}
+.logo small{font-weight:500;font-size:12px;color:var(--mute)}
+@media(max-width:420px){.logo small{display:none}}
 .links{display:flex;gap:4px}
 .links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute);padding:8px 12px;border-radius:999px}
 .links a:hover{color:var(--ink);background:var(--bg2)}
@@ -48,9 +53,8 @@ h2{font-size:clamp(32px,5vw,50px);font-weight:800}
 </style>
 <nav class="nav" aria-label="Glavna navigacija">
   <div class="wrap">
-    <a class="logo" href="#start"><b>k</b>kemal<i>.</i></a>
-    <div class="links" id="links">
-      <a href="#radovi">Radovi</a><a href="#iskustvo">Iskustvo</a><a href="#o-meni">O meni</a><a href="#alati">Alati</a><a href="#fotografija">Fotografija</a><a href="#kontakt">Kontakt</a>
+<a class="logo" href="#start"><b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></b><span>Kemal Beganović<small>Mobile Developer</small></span></a>
+    <div class="links" id="links">      <a href="#radovi">Radovi</a><a href="#iskustvo">Iskustvo</a><a href="#o-meni">O meni</a><a href="#alati">Alati</a><a href="#fotografija">Fotografija</a><a href="#kontakt">Kontakt</a>
     </div>
     <button class="menu" id="menu" aria-label="Otvori meni" aria-expanded="false">☰</button>
   </div>
@@ -78,8 +82,7 @@ h2{font-size:clamp(32px,5vw,50px);font-weight:800}
 .strip{border-top:1px solid var(--line);background:var(--bg2)}
 .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-block:18px;font-size:15px;color:var(--mute)}
 .strip b{color:var(--ink);font-weight:600}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{height:360px;max-width:420px;width:100%;margin:0 auto}.code-bg{padding-left:8%}.c3{display:none}}
-</style>
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{height:360px;max-width:420px;width:100%;margin:0 auto}.code-bg{padding-left:8%}.c3{top:46%;left:auto;right:-4px}}</style>
 <header class="hero" id="start">
   <div class="code-bg" aria-hidden="true">struct Developer {
   let ime = "Kemal Beganović"
@@ -99,20 +102,20 @@ final kemal = Builder(
   <div class="wrap">
     <div>
       <p class="name">Kemal Beganović</p>
-      <h1><span class="g">Mobile</span><br>Software<br>Developer &<br>AI & ML<span class="dot">.</span></h1>
+      <h1><span class="g">Mobile</span><br>Software<br>Developer<span class="dot">.</span><br>AI & ML<span class="dot">.</span></h1>
       <p class="tag">Aplikacije koje rješavaju stvarne probleme.<br>Pravljene za ljude iz moje zajednice.</p>
       <p class="lede">Razvijam nativne mobilne aplikacije za iOS i Android, zajedno s web i backend sistemima koji ih pokreću. Trenutno radim na sistemu eStipendija i studiram softversko inženjerstvo na Univerzitetu u Zenici.</p>
       <div class="cta">
         <a class="btn p" href="#kontakt">Javi se ↗</a>
         <a class="btn" href="#radovi">Pogledaj radove ↓</a>
-        <a class="btn" href="CV KEMAL BEGANOVIĆ_5.12.pdf" target="_blank" rel="noopener">Preuzmi CV ↓</a>
+        <a class="btn" href="KEMAL_BEGANOVIĆ_CV.pdf" target="_blank" rel="noopener">Preuzmi CV ↓</a>
       </div>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="portrait"><img src="kemal.jpg" alt="Kemal Beganović" style="width:100%;height:100%;object-fit:cover"></div>
       <div class="chip c1"><em>↗</em><div><b>Swift & SwiftUI</b><small>Native od prvog piksela.</small></div></div>
-      <div class="chip c3"><em>◎</em><div><b>Flutter · Kotlin</b><small>Obje platforme.</small></div></div>
       <div class="chip c2"><em>⌘</em><div><b>Od ekrana</b><small>do baze u oblaku.</small></div></div>
+      <div class="chip c3"><em>◎</em><div><b>AI & ML</b><small>Python, scikit-learn, pravi podaci.</small></div></div>
     </div>
   </div>
   <div class="strip"><div class="wrap">
@@ -147,7 +150,12 @@ final kemal = Builder(
 .srow span:last-child{font-weight:700}
 .pnote{text-align:center;color:var(--mute);font-size:13px;margin-top:12px}
 @media(max-width:1060px){.work{grid-template-columns:minmax(0,280px) minmax(0,1fr)}.mock{display:none}}
-@media(max-width:700px){.work{grid-template-columns:1fr}.plist{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.pbtn{flex:none;width:auto;scroll-snap-align:start}.pbtn small{display:none}}
+@media(max-width:700px){.work{grid-template-columns:1fr}.plist{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.pbtn{flex:none;width:auto;scroll-snap-align:start}.pbtn small{display:none}.more{flex-direction:column;align-items:stretch;text-align:center}.ghbtn{justify-content:center}}.more{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:32px;padding:22px 26px;border:1px solid var(--line);border-radius:20px;background:var(--card);box-shadow:var(--sh)}
+.more p{margin:0;color:var(--mute)}
+.more p b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
+.ghbtn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;background:#0b0f16;color:#fff;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.ghbtn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(16,24,40,.25)}
+.ghbtn svg{width:20px;height:20px;fill:currentColor}
 </style>
 <section class="band alt" id="radovi">
   <div class="wrap">
@@ -161,6 +169,13 @@ final kemal = Builder(
         <div class="phone"><div class="scr" id="scr"></div></div>
         <p class="pnote">Ilustracija ekrana</p>
       </div>
+    </div>
+     <div class="more">
+      <p><b>Ovo je samo dio onoga na čemu radim.</b>Za još više zanimljivih projekata pogledaj moje GitHub repozitorije.</p>
+      <a class="ghbtn" href="https://github.com/kemalbeganovic24?tab=repositories" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        Pogledaj GitHub
+      </a>
     </div>
   </div>
 </section>
@@ -179,7 +194,7 @@ final kemal = Builder(
     <h2>Softver sa<br>stvarnim utjecajem.</h2>
     <div class="impact">
       <div class="imp"><div class="big">Vitez</div><h3>Aplikacije za zajednicu.</h3><p>eBiblioteka, e-Članarina i eStipendija — digitalizacija usluga za općinu, klubove i građane.</p></div>
-      <div class="imp"><div class="big">4 platforme</div><h3>Jedan developer.</h3><p>iOS (Swift), Android (Kotlin), Python i .NET MAUI, biram alat prema problemu, ne obrnuto.</p></div>
+      <div class="imp"><div class="big">4 platforme</div><h3>Jedan developer.</h3><p>iOS, Android, web i desktop, biram alat prema problemu, ne obrnuto.</p></div>
       <div class="imp"><div class="big">Tim od 4</div><h3>Vođenje projekta.</h3><p>Voditelj projekta eStipendija Vitez: Kanban u YouTrack-u, saradnja s Općinom Vitez, CI/CD na GitHub Actions.</p></div>
     </div>
   </div>
@@ -222,8 +237,8 @@ final kemal = Builder(
       <p class="kick">Malo o meni</p>
       <h2>Radoznao po prirodi.<br>Developer po zanatu.</h2>
       <p class="lede" style="margin-bottom:20px">Ja sam Kemal, student treće godine softverskog inženjerstva iz Viteza.</p>
-      <p>Najviše volim kad aplikacija završi u rukama nekoga ko je stvarno koristi, vlasnice fitnessa, bibliotekara ili studenta koji aplicira za stipendiju. Zato radim cijeli proizvod: interfejs, bazu i sve između.</p>
-      <p>Pored koda fotografišem (sport, događaje, portrete), vodim društvene mreže KMF Vitez i igram stolni tenis za STK „Vitez 1961". Trenutno me najviše zanimaju AI agenti i MCP serveri.</p>
+      <p>Najviše volim kad aplikacija završi u rukama nekoga ko je stvarno koristi, vlasnice fitnessa, fizioterapeut, općinsko društvo ili studenta koji aplicira za stipendiju. Zato radim cijeli proizvod: interfejs, bazu i sve između.</p>
+      <p>Pored koda fotografišem (sport, događaje, portrete), vodim društvene mreže KMF Vitez i igram stolni tenis za STK „Vitez 1961". Trenutno me najviše zanimaju AI & ML kao i Mobilno programiranje u Swiftu.</p>
       <div class="certs">
         <span class="btn" style="cursor:default">🎓 Claude Academy · Claude Code</span>
         <span class="btn" style="cursor:default">🎓 Claude Academy · MCP</span>
@@ -239,7 +254,7 @@ final kemal = Builder(
   nacin: .radoznalo
 )
 
-developer.<span class="ty">uci</span>(<span class="s">"AI agenti + MCP"</span>)
+developer.<span class="ty">uci</span>(<span class="s">"AI agent + Swift"</span>)
 developer.<span class="ty">gradi</span>(za: .zajednica)
     </div>
   </div>
@@ -277,7 +292,7 @@ developer.<span class="ty">gradi</span>(za: .zajednica)
     <div>
       <p class="kick">Druga strana objektiva</p>
       <h2>Oko za detalj.<br>I van koda.</h2>
-      <p>Od 2021. radim kao freelance fotograf u Vitezu — sportske utakmice, događaji i portreti, snimljeni Canonom 6D Mark II i objektivom 70-200mm f/2.8, obrađeni u Lightroomu. Isti osjećaj za kompoziciju nosim u dizajn aplikacija.</p>
+      <p>Od 2021. radim kao freelance fotograf u Vitezu i okolini — fotografišem sportske utakmice, događaje i portrete, snimljeni Canonom 6D Mark II i objektivom 70-200mm f/2.8, obrađeni u Lightroomu. Isti osjećaj za kompoziciju nosim u dizajn aplikacija.</p>
       <div class="cta"><a class="btn p" href="https://kemal-photography.onrender.com" target="_blank" rel="noopener">Kemal Photography ↗</a></div>
     </div>
     <div class="frames" aria-hidden="true">
@@ -330,14 +345,14 @@ footer a{text-decoration:none;font-weight:600;color:var(--ink)}
 {
 const P=[
  {id:'estipendija',n:'eStipendija Vitez',s:'Java · JavaFX',i:'🎓',c:'#0a66ff',t:'DESKTOP / FAKULTETSKI PROJEKAT',sub:'Digitalne stipendije za Općinu Vitez.',d:'Desktop aplikacija koja zamjenjuje papirne prijave za općinske stipendije: studenti apliciraju, komisija pregleda dodijeljene prijave i pravi rang-listu, a admin upravlja korisnicima. Partner je Općina Vitez, Služba za društvene djelatnosti.',tags:['Java 25','JavaFX','MySQL','iText / PDFBox','JUnit','GitHub Actions','YouTrack'],me:'Voditelj projekta u timu od 4: Kanban u YouTrack-u, komunikacija s Općinom, dizajn šeme baze i zajednička MySQL baza u oblaku.',scr:{h:'Rang-lista',r:[['Prijave','128'],['Na pregledu','24'],['Odobreno','41'],['Komisija','3 člana']]}},
+  {id:'procjena-stanova',n:'Procjena Stanova',s:'Python · Machine Learning',i:'🏠',c:'#16a34a',t:'LIČNI PROJEKAT',sub:'ML model koji procjenjuje cijene stanova u BiH.',d:'Model mašinskog učenja treniran na 218 stvarnih oglasa sa olx.ba iz 14 gradova BiH. Iz grada, kvadrature, broja soba i ključnih riječi iz naslova oglasa (renoviran, namješten, centar...) procjenjuje cijenu stana u KM. Uključuje čišćenje podataka, poređenje modela i analizu šta najviše utiče na cijenu.',tags:['Python','pandas','scikit-learn','NumPy','Matplotlib','Jupyter','Git'],me:'Samostalno: prikupljanje podataka vlastitom skriptom, čišćenje (duplikati, greške u cijenama, oglasi van BiH), feature engineering iz teksta naslova, linearna regresija i Random Forest uz 5-fold cross-validation.',scr:{h:'Rezultati modela',r:[['Oglasa','218'],['Gradova','14'],['R²','0.75'],['MAE','~40.000 KM']]}},
  {id:'efit',n:'eFit',s:'Swift · SwiftUI',i:'🏋️',c:'#ff6b2c',t:'iOS / KLIJENTSKI PROJEKAT',sub:'Aplikacija za lokalni fitness centar.',d:'iOS aplikacija napravljena po mjeri za vlasnicu fitness centra. Testirana direktno na njenom telefonu, a distribucija ide preko TestFlight-a i App Store-a.',tags:['Swift','SwiftUI','Xcode','TestFlight'],me:'Kompletan razvoj — od dizajna do isporuke — i Apple Developer nalog.',scr:{h:'Danas',r:[['Članovi','86'],['Treninzi','12'],['Uplate','✓'],['Termin','18:00']]}},
  {id:'arheo',n:'Arheo Portal',s:'React · 3D',i:'◬',c:'#a1662f',t:'WEB / INTERAKTIVNA MAPA',sub:'Arheološka nalazišta Viteza na jednoj mapi.',d:'Interaktivna web mapa arheoloških nalazišta na području općine Vitez, s fotografijama i vlastitim 3D modelima nalaza (.glb) koje posjetilac može okretati.',tags:['React','Tailwind','maptalks','3D .glb'],me:'Razvoj web stranice u saradnji s arheologinjom.',scr:{h:'Nalazišta',r:[['Na mapi','●'],['3D modeli','.glb'],['Fotografije','✓'],['Filter','Period']]}},
- {id:'ebiblioteka',n:'eBiblioteka',s:'Swift · Kotlin',i:'📚',c:'#2a9d8f',t:'iOS + ANDROID / ZAJEDNICA',sub:'Biblioteka u džepu.',d:'Mobilna aplikacija za biblioteku — pretraga knjiga, posudbe i podsjetnici — urađena nativno za obje platforme.',tags:['Swift','SwiftUI','Kotlin','Firebase'],me:'Samostalni razvoj iOS i Android verzije.',scr:{h:'Moje posudbe',r:[['Na stanju','3'],['Rok','7 dana'],['Rezervisano','1'],['Pretraga','⌕']]}},
- {id:'eclanarina',n:'e-Članarina',s:'Swift · Kotlin',i:'€',c:'#6a4cff',t:'iOS + ANDROID / KLUBOVI',sub:'Članarine bez papira.',d:'Aplikacija za praćenje članova i uplata članarina, sa sinkronizacijom u realnom vremenu.',tags:['Swift','Kotlin','Firebase'],me:'Samostalni razvoj obje nativne verzije.',scr:{h:'Članarine',r:[['Aktivni','54'],['Plaćeno','47'],['Kasni','7'],['Mjesec','Dec']]}},
- {id:'efizio',n:'eFizio',s:'Swift · Kotlin',i:'+',c:'#e63946',t:'iOS + ANDROID / ZDRAVLJE',sub:'Podsjetnik za vježbe kod fizioterapeuta.',d:'Aplikacija koja pacijente podsjeća na vježbe i termine kod fizioterapeuta.',tags:['Swift','SwiftUI','Kotlin'],me:'Samostalni razvoj.',scr:{h:'Vježbe danas',r:[['Istezanje','3×10'],['Ramena','2×12'],['Termin','Pet'],['Podsjetnik','✓']]}},
- {id:'robot',n:'Arduino robotska ruka',s:'Arduino · iOS · Android',i:'⚙',c:'#264653',t:'HARDVER / MOBILNO',sub:'Robotska ruka upravljana telefonom.',d:'Robotska ruka na Arduinu, upravljana iz iOS aplikacije i Java Android aplikacije.',tags:['Arduino','Swift','Java','Android'],me:'Hardver, firmware i obje mobilne aplikacije.',scr:{h:'Kontrola',r:[['Baza','90°'],['Lakat','45°'],['Hvataljka','Zatvori'],['Veza','BT ●']]}},
+ {id:'ebiblioteka',n:'eBiblioteka',s:'Swift · Kotlin',i:'📚',c:'#2a9d8f',t:'iOS + ANDROID / ZAJEDNICA',sub:'Biblioteka u džepu.',d:'Mobilna aplikacija za biblioteku: pretraga, pregled knjiga s kompletnim podacima i coverima, unos novih knjiga te posudbe i podsjetnici. Nativno za iOS i Android. U bazi je 258 ručno unesenih knjiga s preko 1000 provjerenih podataka (autori, ISBN, ISSN, COBISS.BH ID, CIP, žanrovi, izdavači, izdanja, jezici, kolekcije), a skeniranje i OCR obrada su postavljeni za bržu evidenciju. Napravljena je i web stranica.',tags:['Swift','SwiftUI','Kotlin','Firebase','Supabase','OCR','React'],me:'Samostalni razvoj iOS i Android verzije, strukture baze i procesa skeniranja i OCR obrade. Preostalo je usaglašavanje posljednih detalja s upravom, nakon čega zajednica dobija svoju prvu digitalizovanu biblioteku.',scr:{h:'Katalog',r:[['Knjiga','258'],['Podataka','1000+'],['Pretraga','⌕'],['OCR','✓']]}}, {id:'eclanarina',n:'e-Članarina',s:'Swift · Kotlin',i:'€',c:'#6a4cff',t:'iOS + ANDROID / KLUBOVI',sub:'Članarine bez papira.',d:'Aplikacija za praćenje članova i uplata članarina, sa sinkronizacijom u realnom vremenu.',tags:['Swift','Kotlin','Firebase'],me:'Samostalni razvoj obje nativne verzije.',scr:{h:'Članarine',r:[['Aktivni','54'],['Plaćeno','47'],['Kasni','7'],['Mjesec','Dec']]}},
+ {id:'efizio',n:'eFizio',s:'Swift · Kotlin · Firebase',i:'+',c:'#e63946',t:'iOS + ANDROID / ZDRAVLJE',sub:'Termini, kartoni i podsjetnici za fizioterapeutsku praksu.',d:'Aplikacija za fizioterapeutsku praksu koja zamjenjuje papirne kartone. Ima zakazivanje termina, digitalne kartone pacijenata i podsjetnike, a praksa je svakodnevno koristi.',tags:['Swift','SwiftUI','Kotlin','Jetpack Compose','Firebase','Figma'],me:'Samostalno, od dogovora zahtjeva s klijentom, preko dizajna i razvoja, do isporuke i dorada po povratnim informacijama.',scr:{h:'Termini danas',r:[['09:00 · Amra H.','Leđa'],['10:30 · Edin K.','Koljeno'],['12:00 · Selma M.','Rame'],['Podsjetnici','✓ poslano']]}},
+{id:'robot',n:'Arduino robotska ruka',s:'Arduino · Android',i:'⚙',c:'#264653',t:'HARDVER / MOBILNO',sub:'Robotska ruka upravljana telefonom.',d:'Robotska ruka na Arduinu, upravljana iz Java Android aplikacije.',tags:['Arduino','Java','Android'],me:'Razvio sam iOS (SwiftUI) i Android (Kotlin, Jetpack Compose) aplikaciju za upravljanje rukom u realnom vremenu preko Bluetootha (HC-05), te njihovu komunikaciju s Arduinom. Kolege iz tima su radile mehaniku i hardver ruke.',scr:{h:'Kontrola',r:[['Baza','90°'],['Lakat','45°'],['Hvataljka','Zatvori'],['Veza','BT ●']]}},
  {id:'otpremnice',n:'Otpremnice i etikete',s:'Java · GS1',i:'▤',c:'#3d5a80',t:'DESKTOP / LOGISTIKA',sub:'Otpremnice i logističke etikete po GS1 standardu.',d:'Java aplikacija za izradu otpremnica i logističkih etiketa s barkodovima prema GS1 standardima.',tags:['Java','IntelliJ IDEA','GS1','ZXing / OkapiBarcode'],me:'Razvoj aplikacije.',scr:{h:'Etiketa SSCC',r:[['Paleta','#0042'],['Barkod','GS1-128'],['Artikli','36'],['Štampa','PDF']]}},
- {id:'maui',n:'Turistička agencija & chatbot',s:'.NET MAUI · Python',i:'✈',c:'#0096c7',t:'CROSS-PLATFORM / FAKULTET',sub:'Rezervacije putovanja i chatbot asistent.',d:'.NET MAUI aplikacija za turističku agenciju i zaseban chatbot projekat s Python backendom.',tags:['C#','.NET MAUI','Python'],me:'Fakultetski projekti.',scr:{h:'Putovanja',r:[['Mostar','1 dan'],['Jahorina','3 dana'],['Chat','Pitaj ●'],['Rezerviši','→']]}}
+ {id:'chatbot',n:'Chatbot za turističku agenciju',s:'.NET MAUI · FastAPI',i:'✈',c:'#0096c7',t:'CROSS-PLATFORM / FAKULTETSKI PROJEKAT',sub:'Podrška korisnicima 24/7 za pitanja o turama.',d:'Chat aplikacija za turističku agenciju u kojoj korisnici pitaju o turama i odmah dobijaju odgovor. Klijent je .NET MAUI aplikacija koja preko REST API-ja razgovara s Python FastAPI backendom. Odgovori su u zasebnoj bazi znanja (tekstualnom fajlu), pa ih agencija mijenja bez diranja koda.',tags:['C#','.NET MAUI','Python','FastAPI','Pydantic','REST API'],me:'Razvoj klijenta i backenda: POST /chat endpoint, pretraga odgovora po ključnim riječima iz baze znanja i povezivanje MAUI aplikacije s API-jem.',scr:{h:'Chat',r:[['Ti: Ture za Mostar?','→'],['Bot: Polazak subotom','✓'],['Ti: Cijena?','→'],['Bot: 45 KM','✓']]}}
 ];
 const pl=document.getElementById('plist'),det=document.getElementById('detail'),scr=document.getElementById('scr');
 pl.innerHTML=P.map((p,k)=>`<button class="pbtn" role="tab" id="t-${p.id}" aria-selected="${k===0}" data-k="${k}"><i style="background:${p.c}">${p.i}</i><span><b>${p.n}</b><small>${p.s}</small></span></button>`).join('');
@@ -351,17 +366,18 @@ pl.addEventListener('keydown',e=>{if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowR
 show(0);
 
 const E=[
+   ['Freelance mobile developer','iOS i Android aplikacije za klijente','jul 2026 — danas','eFizio, eFit i eBiblioteka: od dogovora s klijentom, preko dizajna u Figmi, do isporuke nativnih aplikacija na Firebaseu.'],
+ ['Katriel Dev d.o.o., Travnik','Praksa · web development','nov 2022 — feb 2023','Responzivne web stranice u HTML-u i CSS-u, uvod u Angular i C# backend, timski rad s Gitom.'],
  ['eStipendija Vitez','Voditelj projekta & bekend','okt 2026 - danas','Fakultetski projekat s Općinom Vitez kao partnerom. Vodim tim od četiri člana, Kanban tablu u YouTrack-u, komunikaciju s partnerom i dizajn baze.'],
- ['KMF Vitez','Social media manager i grafički dizajner','okt 2024 — danas','Vođenje društvenih mreža futsal kluba, dizajn objava i fotografisanje utakmica (part-time).'],
- ['Kemal Photography','Freelance fotograf','okt 2021 — danas','Sportska, event i portretna fotografija u Vitezu; obrada u Lightroomu i vlastita portfolio stranica u Reactu.'],
+  ['Arheo Portal','Programer (frontend, 3D i mapa)','sep 2026 - danas','Interaktivna web mapa 29 arheoloških nalazišta Viteza, rađena u saradnji s arheologinjom Suanom Hurem. Razvio sam mapu s filterima po periodima i vremenskoj liniji, galeriju i 3D prikaz nalaza (React, maptalks, Three.js).'], ['KMF Vitez','Social media manager i grafički dizajner','okt 2024 — danas','Vođenje društvenih mreža futsal kluba, dizajn objava i fotografisanje utakmica (part-time).'],
+ ['Kemal Photography','Freelance fotograf','okt 2021 — danas','Sportska, event i portretna fotografija u Vitezu i okolini; Travel fotografija;  obrada u Lightroomu i vlastita portfolio stranica u Reactu.'],
  ['Politehnički fakultet, Univerzitet u Zenici','Softversko inženjerstvo · 3. godina','2024 — danas','Studij softverskog inženjerstva; projekti iz metoda razvoja softvera, mobilnog razvoja i baza podataka.'],
- ['STK „Vitez 1961"','Igrač stolnog tenisa','2010 — danas, aktivno ','Timski sport koji uči disciplini, fokusu i radu pod pritiskom.']
+ ['STK „Vitez 1961"','Aktivni premijerligaški igrač STK "Vitez 1961". ','2010 — danas, aktivno ','Dobitnik priznanja za sportistu godine u općini Vitez (2023.); najboljeg juniora u ekipnim sportovima (2022. i 2017.); najboljeg kadeta u ekipnim sportovima (2016. i 2015.); najbolja kadetska ekipa u SBK (2013. i 2014.); osvajač više od 30 medalja i 7 trofeja. Zabilježio je osvajanje 3. mjesta u ekipnoj konkurenciji na međunarodnom turniru u Varaždinu (Hrvatska), te plasman među 32 najbolja na evropskom turniru "Zagreb ZagiPing 2017".']
 ];
 document.getElementById('exp').innerHTML=E.map(e=>`<details><summary><div><b>${e[0]}</b><small>${e[1]}</small></div><span class="when">${e[2]}</span><span class="pl" aria-hidden="true">+</span></summary><p>${e[3]}</p></details>`).join('');
 
-const T=[['Swift','m'],['SwiftUI','m'],['Kotlin','m'],['Jetpack Compose','m'],['.NET MAUI','m'],['C#','m'],['Java','w'],['JavaFX','w'],['React','w'],['TypeScript','w'],['JavaScript','w'],['Tailwind','w'],['Python','w'],['Firebase','w'],['Supabase','w'],['MySQL','w'],['Arduino','w'],['Git & GitHub','a'],['GitHub Actions','a'],['YouTrack','a'],['Figma','a'],['Xcode','a'],['IntelliJ IDEA','a'],['Claude Code & MCP','a'],['Lightroom','a']];
-const G={m:'Mobilno',w:'Web i backend',a:'Alati i proces'};
-const F=[['all','Sve'],['m','Mobilno'],['w','Web i backend'],['a','Alati i proces']];
+const T=[['Swift','m'],['SwiftUI','m'],['Kotlin','m'],['Jetpack Compose','m'],['.NET MAUI','m'],['C#','m'],['Java','w'],['JavaFX','w'],['React','w'],['TypeScript','w'],['JavaScript','w'],['Tailwind','w'],['Firebase','w'],['Supabase','w'],['MySQL','w'],['Arduino','w'],['Python','d'],['pandas','d'],['NumPy','d'],['scikit-learn','d'],['Matplotlib','d'],['Jupyter','d'],['Git & GitHub','a'],['GitHub Actions','a'],['YouTrack','a'],['Figma','a'],['Xcode','a'],['IntelliJ IDEA','a'],['PyCharm','a'],['Claude Code & MCP','a'],['Lightroom','a']];const G={m:'Mobilno',w:'Web i backend',d:'Data i ML',a:'Alati i proces'};
+const F=[['all','Sve'],['m','Mobilno'],['w','Web i backend'],['d','Data i ML'],['a','Alati i proces']];
 const fl=document.getElementById('filters'),tl=document.getElementById('tools');
 let cur='all';try{cur=localStorage.getItem('kb-filter')||'all'}catch(e){}
 const draw=()=>{fl.innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===cur}">${f[1]}</button>`).join('');tl.innerHTML=T.filter(t=>cur==='all'||t[1]===cur).map(t=>`<div class="tool">${t[0]}<small>${G[t[1]]}</small></div>`).join('')};
